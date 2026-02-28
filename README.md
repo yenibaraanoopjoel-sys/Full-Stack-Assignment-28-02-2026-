@@ -1,6 +1,6 @@
-# Personal Task Dashboard
+# Full-Stack-Assignment-28-02-2026 - Personal Task Dashboard
 
-A small Vite + React + Tailwind project for the assignment.
+A multi-page React application built with Vite and Tailwind CSS that fetches and displays tasks from external APIs.
 
 Quick start:
 
@@ -22,3 +22,4 @@ Next steps:
 - Create a PR from `feature/task-dashboard` to `main`.
 - Record a 2-3 minute walkthrough and upload to Google Drive.
 # Full-Stack-Assignment-28-02-2026-
+# miniREACT-API
